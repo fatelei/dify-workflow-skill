@@ -1,0 +1,22 @@
+{
+  "name": "dify-workflow-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to execute Dify workflows",
+  "type": "module",
+  "main": "scripts/index.js",
+  "bin": {
+    "dify-workflow": "./scripts/cli.js"
+  },
+  "scripts": {
+    "test": "node scripts/cli.js --help"
+  },
+  "keywords": ["dify", "workflow", "ai", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
